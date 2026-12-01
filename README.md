@@ -79,3 +79,6 @@ challenge, the SQL query, and notes about the approach.
 | SQL Project Planning | [HackerRank](https://www.hackerrank.com/challenges/sql-projects/problem?isFullScreen=true) | [Solution](2026-11-17/1-SQL%20Project%20Planing.sql.md) | 2026-11-17 | Medium | Completed |
 | Placements | [HackerRank](https://www.hackerrank.com/challenges/placements/problem?isFullScreen=true) | [Solution](2026-11-17/2-Placements.sql.md) | 2026-11-17 | Medium | Completed |
 | Swapped Food Delivery | [DataLemur](https://datalemur.com/questions/sql-swapped-food-delivery) | [Solution](2026-11-23/1-.sql.md) | 2026-11-23 | Medium | Completed |
+| Combine Two Tables | [LeetCode](https://leetcode.com/problems/combine-two-tables/description/) | [Solution](2026-12-01/1-Combine%20Two%20Tables.sql.md) | 2026-12-01 | Easy | Completed |
+| Second Highest Salary | [LeetCode](https://leetcode.com/problems/second-highest-salary/) | [Solution](2026-12-01/2-176.%20Second%20Highest%20Salary.sql.md) | 2026-12-01 | Easy | Completed |
+| Rank Scores | [LeetCode](https://leetcode.com/problems/rank-scores/description/) | [Solution](2026-12-01/3-Rank%20Scores.sql.md) | 2026-12-01 | Easy | Completed |
