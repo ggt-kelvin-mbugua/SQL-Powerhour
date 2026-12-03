@@ -82,3 +82,6 @@ challenge, the SQL query, and notes about the approach.
 | Combine Two Tables | [LeetCode](https://leetcode.com/problems/combine-two-tables/description/) | [Solution](2026-12-01/1-Combine%20Two%20Tables.sql.md) | 2026-12-01 | Easy | Completed |
 | Second Highest Salary | [LeetCode](https://leetcode.com/problems/second-highest-salary/) | [Solution](2026-12-01/2-176.%20Second%20Highest%20Salary.sql.md) | 2026-12-01 | Easy | Completed |
 | Rank Scores | [LeetCode](https://leetcode.com/problems/rank-scores/description/) | [Solution](2026-12-01/3-Rank%20Scores.sql.md) | 2026-12-01 | Easy | Completed |
+| Employees Earning More Than Their Managers | [LeetCode](https://leetcode.com/problems/employees-earning-more-than-their-managers/description/) | [Solution](2026-12-03/1-Employees%20Earning%20More%20Than%20Their%20Managers.sql.md) | 2026-12-03 | Easy | Completed |
+| Consecutive Numbers | [LeetCode](https://leetcode.com/problems/consecutive-numbers/) | [Solution](2026-12-03/2-Consecutive%20Numbers.sql.md) | 2026-12-03 | Easy | Completed |
+| Duplicate Emails | [LeetCode](https://leetcode.com/problems/duplicate-emails/) | [Solution](2026-12-03/3-Duplicate%20Emails.sql.md) | 2026-12-03 | Easy | Completed |
