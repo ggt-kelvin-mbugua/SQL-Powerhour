@@ -85,3 +85,5 @@ challenge, the SQL query, and notes about the approach.
 | Employees Earning More Than Their Managers | [LeetCode](https://leetcode.com/problems/employees-earning-more-than-their-managers/description/) | [Solution](2026-12-03/1-Employees%20Earning%20More%20Than%20Their%20Managers.sql.md) | 2026-12-03 | Easy | Completed |
 | Consecutive Numbers | [LeetCode](https://leetcode.com/problems/consecutive-numbers/) | [Solution](2026-12-03/2-Consecutive%20Numbers.sql.md) | 2026-12-03 | Easy | Completed |
 | Duplicate Emails | [LeetCode](https://leetcode.com/problems/duplicate-emails/) | [Solution](2026-12-03/3-Duplicate%20Emails.sql.md) | 2026-12-03 | Easy | Completed |
+| Department Highest Salary | [LeetCode](https://leetcode.com/problems/department-highest-salary/) | [Solution](2026-12-07/1-184.%20Department%20Highest%20Salary.sql.md) | 2026-12-07 | Easy | Completed |
+| Department Top Three Salaries | [LeetCode](https://leetcode.com/problems/department-top-three-salaries/description/) | [Solution](2026-12-07/2-185.%20Department%20Top%20Three%20Salaries.sql.md) | 2026-12-07 | Medium | Completed |
