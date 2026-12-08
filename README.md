@@ -87,3 +87,4 @@ challenge, the SQL query, and notes about the approach.
 | Duplicate Emails | [LeetCode](https://leetcode.com/problems/duplicate-emails/) | [Solution](2026-12-03/3-Duplicate%20Emails.sql.md) | 2026-12-03 | Easy | Completed |
 | Department Highest Salary | [LeetCode](https://leetcode.com/problems/department-highest-salary/) | [Solution](2026-12-07/1-184.%20Department%20Highest%20Salary.sql.md) | 2026-12-07 | Easy | Completed |
 | Department Top Three Salaries | [LeetCode](https://leetcode.com/problems/department-top-three-salaries/description/) | [Solution](2026-12-07/2-185.%20Department%20Top%20Three%20Salaries.sql.md) | 2026-12-07 | Medium | Completed |
+| Interviews | [HackerRank](https://www.hackerrank.com/challenges/interviews/problem?isFullScreen=true) | [Solution](2026-12-08/1-Interviews.sql.md) | 2026-12-08 | Hard | Completed |
