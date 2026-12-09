@@ -88,3 +88,6 @@ challenge, the SQL query, and notes about the approach.
 | Department Highest Salary | [LeetCode](https://leetcode.com/problems/department-highest-salary/) | [Solution](2026-12-07/1-184.%20Department%20Highest%20Salary.sql.md) | 2026-12-07 | Easy | Completed |
 | Department Top Three Salaries | [LeetCode](https://leetcode.com/problems/department-top-three-salaries/description/) | [Solution](2026-12-07/2-185.%20Department%20Top%20Three%20Salaries.sql.md) | 2026-12-07 | Medium | Completed |
 | Interviews | [HackerRank](https://www.hackerrank.com/challenges/interviews/problem?isFullScreen=true) | [Solution](2026-12-08/1-Interviews.sql.md) | 2026-12-08 | Hard | Completed |
+| Big Countries | [LeetCode](https://leetcode.com/problems/big-countries/) | [Solution](2026-12-09/1-Big%20Countries.sql.md) | 2026-12-09 | Easy | Completed |
+| Employee Bonus | [LeetCode](https://leetcode.com/problems/employee-bonus/) | [Solution](2026-12-09/2-Employee%20Bonus.sql.md) | 2026-12-09 | Easy | Completed |
+| Find Customer Referee | [LeetCode](https://leetcode.com/problems/find-customer-referee/) | [Solution](2026-12-09/3-Find%20Customer%20Referee.sql.md) | 2026-12-09 | Easy | Completed |
