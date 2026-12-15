@@ -91,3 +91,6 @@ challenge, the SQL query, and notes about the approach.
 | Big Countries | [LeetCode](https://leetcode.com/problems/big-countries/) | [Solution](2026-12-09/1-Big%20Countries.sql.md) | 2026-12-09 | Easy | Completed |
 | Employee Bonus | [LeetCode](https://leetcode.com/problems/employee-bonus/) | [Solution](2026-12-09/2-Employee%20Bonus.sql.md) | 2026-12-09 | Easy | Completed |
 | Find Customer Referee | [LeetCode](https://leetcode.com/problems/find-customer-referee/) | [Solution](2026-12-09/3-Find%20Customer%20Referee.sql.md) | 2026-12-09 | Easy | Completed |
+| Exchange Seats | [LeetCode](https://leetcode.com/problems/exchange-seats/) | [Solution](2026-12-15/1-Exchange%20Seats.sql.md) | 2026-12-15 | Medium | Completed |
+| Employee Bonus | [LeetCode](https://leetcode.com/problems/employee-bonus/) | [Solution](2026-12-15/2-Employee%20Bonus.sql.md) | 2026-12-15 | Easy | Completed |
+| Find Customer Referee | [LeetCode](https://leetcode.com/problems/find-customer-referee/description/) | [Solution](2026-12-15/3-Find%20Customer%20Referee.sql.md) | 2026-12-15 | Easy | Completed |
