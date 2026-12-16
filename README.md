@@ -94,3 +94,7 @@ challenge, the SQL query, and notes about the approach.
 | Exchange Seats | [LeetCode](https://leetcode.com/problems/exchange-seats/) | [Solution](2026-12-15/1-Exchange%20Seats.sql.md) | 2026-12-15 | Medium | Completed |
 | Employee Bonus | [LeetCode](https://leetcode.com/problems/employee-bonus/) | [Solution](2026-12-15/2-Employee%20Bonus.sql.md) | 2026-12-15 | Easy | Completed |
 | Find Customer Referee | [LeetCode](https://leetcode.com/problems/find-customer-referee/description/) | [Solution](2026-12-15/3-Find%20Customer%20Referee.sql.md) | 2026-12-15 | Easy | Completed |
+| Customers Who Bought All Products | [LeetCode](https://leetcode.com/problems/customers-who-bought-all-products/description/) | [Solution](2026-12-16/1-Customers%20Who%20Bought%20All%20Products.sql.md) | 2026-12-16 | Medium | Completed |
+| Actors and Directors Who Cooperated At Least Three Times | [LeetCode](https://leetcode.com/problems/actors-and-directors-who-cooperated-at-least-three-times/) | [Solution](2026-12-16/2-Actors%20and%20Directors%20Who%20Cooperated%20At%20Least%20Three%20Times.sql.md) | 2026-12-16 | Easy | Completed |
+| Product Sales Analysis I | [LeetCode](https://leetcode.com/problems/product-sales-analysis-i/description/) | [Solution](2026-12-16/3-%20Product%20Sales%20Analysis%20I.sql.md) | 2026-12-16 | Easy | Completed |
+| Reformat Department Table | [LeetCode](https://leetcode.com/problems/reformat-department-table/description/) | [Solution](2026-12-16/4-Reformat%20Department%20Table.sql.md) | 2026-12-16 | Easy | Completed |
